@@ -168,6 +168,27 @@
         "anzahl": 1,
         "ds_modified": "27.10.2026 11:45:06"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 3159,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.79772109015648,
+          51.05991855807251
+        ]
+      },
+      "properties": {
+        "standort": "Elbwiesen unterhalb Spectos GmbH, Käthe-Kollwitz-Ufer 91",
+        "jahr": 2026,
+        "abbrenn_datum": "20.11.2026 17:15:00",
+        "art": "Anzeige",
+        "kategorie": 4,
+        "anlass": "25-jähriges Firmenjubiläum",
+        "anzahl": 1,
+        "ds_modified": "04.11.2026 09:32:30"
+      }
     }
   ]
 }
