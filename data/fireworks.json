@@ -189,6 +189,48 @@
         "anzahl": 1,
         "ds_modified": "04.11.2026 09:32:30"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 3166,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.843862750138078,
+          51.00358558142103
+        ]
+      },
+      "properties": {
+        "standort": "92. Grundschule Großzschachwitz, Großzschachwitzer Straße 29",
+        "jahr": 2026,
+        "abbrenn_datum": "12.12.2026 19:15:00",
+        "art": "Anzeige",
+        "kategorie": 3,
+        "anlass": "Straßenfest \"Zschachwitzer Dorfmeile\" (Adventsmarkt) ",
+        "anzahl": 1,
+        "ds_modified": "25.11.2026 11:00:19"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3167,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.74647005190534,
+          51.125848757441965
+        ]
+      },
+      "properties": {
+        "standort": "Globus Baumarkt, Rähnitzer Allee 10 ",
+        "jahr": 2026,
+        "abbrenn_datum": "28.12.2026 18:00:00",
+        "art": "Anzeige",
+        "kategorie": 3,
+        "anlass": "Produktvorführung",
+        "anzahl": 1,
+        "ds_modified": "25.11.2026 11:17:04"
+      }
     }
   ]
 }
