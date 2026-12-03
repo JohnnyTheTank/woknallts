@@ -231,6 +231,27 @@
         "anzahl": 1,
         "ds_modified": "25.11.2026 11:17:04"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 3169,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.78942661775193,
+          51.00396373330578
+        ]
+      },
+      "properties": {
+        "standort": "Parkplatz Selgros Markt, Dohnaer Straße 190",
+        "jahr": 2026,
+        "abbrenn_datum": "10.12.2026 17:00:00",
+        "art": "Anzeige",
+        "kategorie": 3,
+        "anlass": "Produktvorführung",
+        "anzahl": 1,
+        "ds_modified": "02.12.2026 10:04:31"
+      }
     }
   ]
 }
