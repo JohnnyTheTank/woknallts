@@ -252,6 +252,27 @@
         "anzahl": 1,
         "ds_modified": "02.12.2026 10:04:31"
       }
+    },
+    {
+      "type": "Feature",
+      "id": 3170,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.868022706766965,
+          51.00901730890338
+        ]
+      },
+      "properties": {
+        "standort": "Elberadweg unterhalb Schlosspark Pillnitz, August-Böckstiegel-Straße 2",
+        "jahr": 2026,
+        "abbrenn_datum": "31.12.2026 23:55:00",
+        "art": "Anzeige",
+        "kategorie": 3,
+        "anlass": "Silvesterveranstaltung",
+        "anzahl": 1,
+        "ds_modified": "09.12.2026 09:47:55"
+      }
     }
   ]
 }
